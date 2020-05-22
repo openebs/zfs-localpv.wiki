@@ -1,12 +1,12 @@
 # E2e test cases for ZFS-LocalPV
 
-* ### Automated test cases into e2e-pipelines
+### Automated test cases into e2e-pipelines
    https://gitlab.openebs.ci/openebs/e2e-nativek8s/pipelines/
 
-1. Validation of ZFS-LocalPV provisioner.
-2. Provision and Deprovision of ZFS-volume with Percona-mysql application (Both ext4 and zfs file system).
-3. Validation of ZFS-LocalPV snapshot.
-4. Validation of ZFS-LocalPV clone.
+1. [ ] Validation of ZFS-LocalPV provisioner.
+2. [ ] Provision and Deprovision of ZFS-volume with Percona-mysql application (Both ext4 and zfs file system).
+3. [ ] Validation of ZFS-LocalPV snapshot.
+4. [ ] Validation of ZFS-LocalPV clone.
 
 * ### Manual test cases
 
