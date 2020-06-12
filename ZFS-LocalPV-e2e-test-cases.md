@@ -3,14 +3,33 @@
 * ### Automated test cases into e2e-pipelines
    https://gitlab.openebs.ci/openebs/e2e-nativek8s/pipelines/
 
-1. Validation of ZFS-LocalPV provisioner.
-2. Provision and Deprovision of ZFS-volume with Percona-mysql application (File system: xfs,zfs,ext4)
-3. Validation of ZFS-LocalPV snapshot and clone.(Application: Percona-mysql, File-systems: xfs,zfs,ext4)
-4. Verification of the zvolume properties set via the storage-class.
-5. Modification of zvolume properties after zvolume creation i.e. at runtime(File-system: xfs,zfs,ext4 and 
-   Properties: compression,dedup)
-6. ZFS volume resize test. (File-system: xfs,zfs,ext4) 
-7. Install zfs-localpv provisioner in High Availability
+- Installation
+  1. Validation of installing ZFS-LocalPV provisioner.
+  2. Install ZFSPV controller in High Availabilty (HA) and check the behaviour of zvolume when one of the 
+     controller replica is down.
+
+- Volume Provisioning
+  1. E2e test for succesfully provision and deprovision of the volume.
+  2. E2e test of custom-topology support for ZFSPV set via storage-class.
+
+- Zvolume Properties
+  1. Verification of zvolume properties set via the storage-class.
+  2. Modification of zvolume properties after zvolume creation i.e. at runtime (Properties: compression & dedup)
+
+- Volume Resize
+  1. ZFS volume resize test. (File-system: zfs,xfs and ext4)
+ 
+- Snapshot & clone
+  1. E2e test case for ZFS-LocalPV snapshot and clone (File-system: zfs,xfs and ext4)
+
+- Infra-chaos
+  1. Testcase for restart of the docker runtime on node where volume is provisioned.
+  2. Testcase for restart of kubelet services on node where volume is provisioned.
+
+- Upgrade Testing
+  1. Upgrade of the ZFS-LocalPV components and verify that older volume is not impacting with any issue.
+  2. Provision of the new volume after upgrading the zfspv-components
+
 
 * ### Manual test cases
 
