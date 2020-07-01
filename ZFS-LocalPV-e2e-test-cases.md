@@ -11,6 +11,7 @@
 - Volume Provisioning
   1. E2e test for succesfully provision and deprovision of the volume.
   2. E2e test of custom-topology support for ZFSPV set via storage-class.
+  3. E2e test for Raw-block-volume support for ZFSPV.
 
 - Zvolume Properties
   1. Verification of zvolume properties set via the storage-class.
