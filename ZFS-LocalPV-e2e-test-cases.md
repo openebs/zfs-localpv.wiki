@@ -3,6 +3,29 @@
 * ### Automated test cases into e2e-pipelines
    https://gitlab.openebs.ci/openebs/e2e-nativek8s/pipelines/
 
+  ### # Pipeline cluster environment details:
+  **Kubernetes version:** v1.17.3 (1 master + 3 worker_node cluster)
+
+  **Application used for E2e test flow:** Percona-mysql
+
+  **OS details:**
+  ```
+  $ cat /etc/os-release 
+  NAME="Ubuntu"
+  VERSION="18.04.3 LTS (Bionic Beaver)"
+  ID=ubuntu
+  ID_LIKE=debian
+  PRETTY_NAME="Ubuntu 18.04.3 LTS"
+  VERSION_ID="18.04"
+  HOME_URL="https://www.ubuntu.com/"
+  SUPPORT_URL="https://help.ubuntu.com/"
+  BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+  PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+  VERSION_CODENAME=bionic
+  UBUNTU_CODENAME=bionic
+  ```
+
+
 - Installation
   1. Validation of installing ZFS-LocalPV provisioner.
   2. Install ZFSPV controller in High Availabilty (HA) and check the behaviour of zvolume when one of the 
