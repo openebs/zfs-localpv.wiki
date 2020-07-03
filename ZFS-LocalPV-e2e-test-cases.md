@@ -4,7 +4,7 @@
    https://gitlab.openebs.ci/openebs/e2e-nativek8s/pipelines/
 
   ### # Pipeline cluster environment details:
-  **Kubernetes version:** v1.17.3 (1 master + 3 worker_node cluster)
+  **Kubernetes version:** v1.17.2 (1 master + 3 worker_node cluster)
 
   **Application used for E2e test flow:** Percona-mysql
 
