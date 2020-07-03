@@ -8,6 +8,11 @@
 
   **Application used for E2e test flow:** Percona-mysql
 
+  **ZFS version:**
+
+    `$ modinfo zfs | grep -iw version`
+    `version:       0.8.1-1ubuntu14.4`
+
   **OS details:**
   ```
   $ cat /etc/os-release 
