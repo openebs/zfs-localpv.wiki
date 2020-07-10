@@ -37,7 +37,7 @@
      controller replica is down.
 
 - Volume Provisioning
-  1. E2e test for succesfully provision and deprovision of the volume.
+  1. E2e test for succesfully provision and deprovision of the volume. (fsTypes: zfs, xfs, ext4 and btrfs)
   2. E2e test of custom-topology support for ZFSPV set via storage-class.
   3. E2e test for Raw-block-volume support for ZFSPV.
 
@@ -49,7 +49,7 @@
   1. ZFS volume resize test. (File-system: zfs,xfs and ext4)
  
 - Snapshot & clone
-  1. E2e test case for ZFS-LocalPV snapshot and clone (File-system: zfs,xfs and ext4)
+  1. E2e test case for ZFS-LocalPV snapshot and clone (File-system: zfs,xfs,ext4 and btrfs)
 
 - Infra-chaos
   1. Testcase for restart of the docker runtime on node where volume is provisioned.
