@@ -43,7 +43,7 @@
 
 - Zvolume Properties
   1. Verification of zvolume properties set via the storage-class.
-  2. Modification of zvolume properties after zvolume creation i.e. at runtime (Properties: compression & dedup)
+  2. Modification of zvolume properties after zvolume creation i.e. at runtime (Properties: compression,dedup and recordsize)
 
 - Volume Resize
   1. ZFS volume resize test. (File-system: zfs,xfs and ext4)
