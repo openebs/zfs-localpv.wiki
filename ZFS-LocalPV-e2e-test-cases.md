@@ -40,6 +40,7 @@
   1. E2e test for succesfully provision and deprovision of the volume. (fsTypes: zfs, xfs, ext4 and btrfs)
   2. E2e test of custom-topology support for ZFSPV set via storage-class.
   3. E2e test for Raw-block-volume support for ZFSPV.
+  4. E2e test for shared mount support for zfs-localpv.
 
 - Zvolume Properties
   1. Verification of zvolume properties set via the storage-class.
