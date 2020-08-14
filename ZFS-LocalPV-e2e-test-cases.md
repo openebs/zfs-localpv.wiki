@@ -3,7 +3,7 @@
   ### Automated test cases into e2e-pipelines
    https://gitlab.openebs.ci/openebs/e2e-nativek8s/pipelines/
   - To see the CI/E2E summary of the gitlab pipelines [[click here]](https://openebs.ci) and switch to `k8s` tab under `stable releases` category.
-
+  - See the test results and the README files for test-cases [[click here]](https://github.com/mayadata-io/e2e-nativek8s) and navigate to various stages. 
   ### Pipeline cluster environment details:
   **Kubernetes version:** v1.17.2 (1 master + 3 worker_node cluster)
 
